@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Pickin up Grand Vibrations
+title: Pickin Up Grand Vibrations
 description: System Dynamics Group Project
 image: /assets/images/piano-hammer.png
 ---
